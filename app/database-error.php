@@ -1,0 +1,1 @@
+<div class="alert alert-warning"><h1 class="h4">Newstech needs its database</h1><p class="mb-0">Start MySQL in XAMPP, create the <code>newstech_midsem</code> database, and import <code>database/schema.sql</code>. Then refresh this page.</p></div>

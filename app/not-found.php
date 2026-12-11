@@ -1,0 +1,1 @@
+<div class="text-center py-5"><p class="eyebrow">404 · Edition desk</p><h1 class="display-5 fw-bold"><?= e($title ?? 'Story not found') ?></h1><p class="text-secondary">That page is not in this edition.</p><a class="read-link" href="<?= e(url()) ?>">Return to the front page →</a></div>
